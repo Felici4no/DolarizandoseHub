@@ -21,11 +21,30 @@
     font-size: 1.5rem;
     color: var(--color-text-main);
     letter-spacing: -0.5px;
+    z-index: 1001;
+    /* Ensure logo is above menu overlay if needed */
 }
 
 .logo img {
-    height: 50px;
+    height: 60px;
+    /* Increased slightly for better visibility of new logo */
     width: auto;
+}
+
+.brand-blue {
+    color: var(--color-blue);
+}
+
+.brand-red {
+    color: var(--color-red);
+}
+
+.menu-icon {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: var(--color-blue);
+    z-index: 1001;
 }
 
 .nav ul {
@@ -37,22 +56,52 @@
 .nav a {
     font-weight: 500;
     color: var(--color-blue);
+    font-size: 1rem;
 }
 
 .nav a:hover {
     color: var(--color-red);
 }
 
+.nav .btn-primary {
+    color: var(--color-white);
+}
+
 /* Mobile responsive */
 @media (max-width: 768px) {
-    .header-container {
-        flex-direction: column;
-        gap: 1rem;
+    .menu-icon {
+        display: block;
+    }
+
+    .nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        /* Hidden off-screen */
+        width: 70%;
+        height: 100vh;
+        background-color: var(--color-white);
+        box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+        transition: right 0.3s ease-in-out;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+    }
+
+    .nav.active {
+        right: 0;
+        /* Slide in */
     }
 
     .nav ul {
-        gap: 1rem;
-        flex-wrap: wrap;
-        justify-content: center;
+        flex-direction: column;
+        gap: 3rem;
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav a {
+        font-size: 1.5rem;
     }
 }

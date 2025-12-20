@@ -16,6 +16,7 @@ const Footer = () => {
                             <li><a href="#hero">Início</a></li>
                             <li><a href="#services">Serviços</a></li>
                             <li><a href="#community">Comunidade</a></li>
+                            <li><a href="https://www.instagram.com/dolarizandose/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
                         </ul>
                     </div>
                     <div className="footer-contact">

@@ -19,7 +19,7 @@ const Hero = () => {
                 </div>
                 <div className="hero-image">
                     {/* Placeholder for a hero illustration or just using CSS shapes/bg */}
-                    <div className="hero-circle"></div>
+                    <div className="hero-visual-abstract"></div>
                 </div>
             </div>
         </section>

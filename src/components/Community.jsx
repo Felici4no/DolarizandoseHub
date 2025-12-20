@@ -21,8 +21,8 @@ const Community = () => {
                     </div>
                     <div className="community-visual">
                         <div className="stat-card">
-                            <span className="number">500+</span>
-                            <span className="label">Membros Ativos</span>
+                            <span className="number">900k+</span>
+                            <span className="label">Pessoas Impactadas</span>
                         </div>
                         <div className="stat-card">
                             <span className="number">$10M+</span>

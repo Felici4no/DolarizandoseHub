@@ -50,6 +50,31 @@ img {
   display: block;
 }
 
+/* Global Responsive Rules */
+img,
+video,
+iframe,
+.container {
+  max-width: 100%;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+}
+
+/* Force elements to respect container width */
+h1,
+h2,
+h3,
+p,
+div {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
 /* Utilities */
 .container {
   max-width: 1200px;
