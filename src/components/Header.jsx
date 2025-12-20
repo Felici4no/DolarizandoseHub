@@ -31,6 +31,7 @@ const Header = () => {
                         <li><a href="#hero" onClick={closeMenu}>Início</a></li>
                         <li><a href="#community" onClick={closeMenu}>Comunidade</a></li>
                         <li><a href="#services" onClick={closeMenu}>Serviços</a></li>
+                        <li><a href="#login" className="btn-login" onClick={closeMenu}>Entrar</a></li>
                         <li><a href="#footer" className="btn btn-primary" onClick={closeMenu}>Contato</a></li>
                     </ul>
                 </nav>
