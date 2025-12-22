@@ -1,5 +1,6 @@
 import React from 'react';
 import './Hero.css';
+import WorldMap from './WorldMap';
 
 const Hero = () => {
     return (
@@ -19,7 +20,9 @@ const Hero = () => {
                 </div>
                 <div className="hero-image">
                     {/* Placeholder for a hero illustration or just using CSS shapes/bg */}
-                    <div className="hero-visual-abstract"></div>
+                    <div className="hero-visual-abstract">
+                        <WorldMap />
+                    </div>
                 </div>
             </div>
         </section>
